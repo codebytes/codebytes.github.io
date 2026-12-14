@@ -1,7 +1,8 @@
 ---
 title: "Building an AOT-ready NuGet library in C# 15"
 draft: false
-date: "2026-12-13T12:00:00-05:00"
+date: "2026-12-14T00:00:00-05:00"
+publishDate: "2026-12-13T12:00:00-05:00"
 image: "featured.png"
 featureImage: "featured.png"
 categories:
