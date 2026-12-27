@@ -31,12 +31,12 @@ I regularly speak at conferences and meetups around the world. If you're interes
 
 {{< timeline >}}
 
-{{< timelineItem icon="comment" header="<a href='https://buildstuff.events/'>Build Stuff 2026 Lithuania</a>" badge="Dec 2-4" >}}
-<ul><li><a href="https://github.com/codebytes/azure-resiliency">Resilient by Design</a></li></ul>
-{{< /timelineItem >}}
-
 {{< timelineItem icon="comment" header="<a href='https://ndclondon.com/'>NDC London 2027</a>" badge="Jan 25-29" >}}
 <ul><li><a href="https://github.com/codebytes/azure-resiliency">Resilient by Design</a></li><li><a href="https://github.com/codebytes/shipping-with-ai">Shipping with AI Without Shipping Regret</a></li></ul>
+{{< /timelineItem >}}
+
+{{< timelineItem icon="comment" header="<a href='https://swetugg.se/'>Swetugg Stockholm 2027</a>" badge="Feb 2-3" >}}
+<ul><li><a href="https://github.com/codebytes/shipping-with-ai">Shipping with AI Without Shipping Regret</a></li></ul>
 {{< /timelineItem >}}
 
 {{< timelineItem icon="comment" header="<a href='https://www.iglooconf.fi/'>IglooConf 2027</a>" badge="Feb 4-5" >}}
@@ -45,6 +45,10 @@ I regularly speak at conferences and meetups around the world. If you're interes
 
 {{< timelineItem icon="comment" header="<a href='https://confoo.ca/'>ConFoo Montréal 2027</a>" badge="Feb 24-26" >}}
 <ul><li><a href="https://github.com/codebytes/container-security">Guardians of the Containers</a></li><li><a href="https://github.com/codebytes/aspire-polyglot">Polyglot Aspire: One AppHost, Many Languages</a></li></ul>
+{{< /timelineItem >}}
+
+{{< timelineItem icon="comment" header="<a href='https://devoxx.gr/'>Devoxx Greece 2027</a>" badge="Apr 15-17" >}}
+<ul><li><a href="https://github.com/codebytes/agent-skills">Agent Skills and the Cost of Context</a></li></ul>
 {{< /timelineItem >}}
 
 {{< /timeline >}}
@@ -60,6 +64,7 @@ Events are grouped by year, newest first. Month-only dates reflect the available
 
 | Event | Date | Talks |
 | --- | --- | --- |
+| [Build Stuff 2026 Lithuania](https://buildstuff.events/) | Dec 2-4 | [Resilient by Design](https://github.com/codebytes/azure-resiliency) |
 | [Techorama Netherlands 2026](https://techorama.nl/) | Oct 28 | [MITRE ATT&CK for Developers](https://github.com/codebytes/mitre-attack-for-devs) |
 | | | [The Well-Architected Architect](https://github.com/codebytes/the-well-architected-architect) |
 | [HelloStavanger 2026](https://www.hellostavanger.no/) | Oct 21-22 | [Shipping with AI Without Shipping Regret](https://github.com/codebytes/shipping-with-ai) |
